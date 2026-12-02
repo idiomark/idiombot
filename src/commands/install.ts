@@ -5,7 +5,7 @@
  * and spec.md sample-size table (2026-12-02 clone).
  */
 import type { SlashCommand } from './types';
-import { WAX_RED } from './idiomark';
+import { WAX_RED } from './tokens';
 
 const install: SlashCommand = {
 	name: 'install',

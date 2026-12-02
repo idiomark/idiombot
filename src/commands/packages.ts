@@ -5,7 +5,7 @@
  * 2026-12-02: all six at 0.1.3, MIT. npm descriptions are canonical.
  */
 import type { SlashCommand } from './types';
-import { WAX_RED } from './idiomark';
+import { WAX_RED } from './tokens';
 
 const packages: SlashCommand = {
 	name: 'packages',

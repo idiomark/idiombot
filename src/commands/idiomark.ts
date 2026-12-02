@@ -5,8 +5,9 @@
  * docs-site/docs/{intro,why-idiomark}.md (2026-12-02 clone).
  */
 import type { SlashCommand } from './types';
+import { WAX_RED } from './tokens';
 
-export const WAX_RED = 0xb8402a; // single accent — no other color anywhere
+export { WAX_RED };
 
 const idiomark: SlashCommand = {
 	name: 'idiomark',

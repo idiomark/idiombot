@@ -5,7 +5,7 @@
  * Spec status from spec/v1 + spec/v2 READMEs and docs-site/docs/{spec,v2-usage}.md.
  */
 import type { SlashCommand } from './types';
-import { WAX_RED } from './idiomark';
+import { WAX_RED } from './tokens';
 
 const docs: SlashCommand = {
 	name: 'docs',

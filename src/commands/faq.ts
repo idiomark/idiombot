@@ -6,7 +6,7 @@
  * table is stale — the bot says model-agnostic, full stop.
  */
 import type { SlashCommand } from './types';
-import { WAX_RED } from './idiomark';
+import { WAX_RED } from './tokens';
 
 const faq: SlashCommand = {
 	name: 'faq',

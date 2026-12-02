@@ -1,8 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { COMMANDS, COMMAND_NAMES } from './index';
+import { WAX_RED } from './tokens';
 import type { CommandResponse, SlashCommand } from './types';
-
-const WAX_RED = 0xb8402a;
 
 // The registry test above proves every COMMAND_NAMES entry exists; this
 // lookup narrows past noUncheckedIndexedAccess for the content tests.
@@ -10,7 +9,8 @@ const cmd = (name: string): SlashCommand => COMMANDS[name]!;
 
 // Emoji + symbol ranges that read as emoji in Discord. Arrows (U+2192) and
 // plain punctuation are allowed — the rulings ban emoji, not typography.
-const EMOJI = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{2B00}-\u{2BFF}]/u;
+const EMOJI =
+	/[\u{231A}-\u{23FF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{1F000}-\u{1FAFF}\u{1F1E6}-\u{1F1FF}]/u;
 
 function visibleText(response: CommandResponse): string {
 	const embed = response.data.embeds![0]!;
