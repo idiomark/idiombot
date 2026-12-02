@@ -1,0 +1,16 @@
+{
+  "name": "idiombot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Discord bot for the idiomark community - .idiomark format slash commands",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --passWithNoTests",
+    "deploy": "echo 'deploy not wired yet'"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241205.0",
+    "vitest": "^2.1.8"
+  }
+}
