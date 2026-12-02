@@ -5,12 +5,14 @@
   "description": "Discord bot for the idiomark community - .idiomark format slash commands",
   "type": "module",
   "license": "MIT",
+  "main": "src/index.ts",
   "scripts": {
-    "test": "vitest run --passWithNoTests",
-    "deploy": "echo 'deploy not wired yet'"
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261129.1",
+    "typescript": "^5.9.0",
     "vitest": "^2.1.8"
   }
 }
