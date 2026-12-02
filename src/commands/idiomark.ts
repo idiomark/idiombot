@@ -4,14 +4,13 @@
  * Copy sourced from github.com/idiomark/idiomark README and
  * docs-site/docs/{intro,why-idiomark}.md (2026-12-02 clone).
  */
-import type { SlashCommand } from './types';
+import { commandMeta, type SlashCommand } from './types';
 import { WAX_RED } from './tokens';
 
 export { WAX_RED };
 
 const idiomark: SlashCommand = {
-	name: 'idiomark',
-	description: 'What the .idiomark personality format is',
+	...commandMeta('idiomark'),
 	response: {
 		type: 4,
 		data: {

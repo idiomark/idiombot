@@ -4,12 +4,11 @@
  * Copy sourced from docs-site/docs/{installation,getting-started,quickstart,cli}.md
  * and spec.md sample-size table (2026-12-02 clone).
  */
-import type { SlashCommand } from './types';
+import { commandMeta, type SlashCommand } from './types';
 import { WAX_RED } from './tokens';
 
 const install: SlashCommand = {
-	name: 'install',
-	description: 'Install the idiomark CLI and SDK',
+	...commandMeta('install'),
 	response: {
 		type: 4,
 		data: {

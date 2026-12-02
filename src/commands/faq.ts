@@ -5,12 +5,11 @@
  * repo README (2026-12-02 clone). No model names: the docs compatibility
  * table is stale — the bot says model-agnostic, full stop.
  */
-import type { SlashCommand } from './types';
+import { commandMeta, type SlashCommand } from './types';
 import { WAX_RED } from './tokens';
 
 const faq: SlashCommand = {
-	name: 'faq',
-	description: 'FAQ — privacy, prompting, honest status',
+	...commandMeta('faq'),
 	response: {
 		type: 4,
 		data: {

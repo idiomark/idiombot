@@ -1,0 +1,22 @@
+[
+	{
+		"name": "idiomark",
+		"description": "What the .idiomark personality format is"
+	},
+	{
+		"name": "install",
+		"description": "Install the idiomark CLI and SDK"
+	},
+	{
+		"name": "packages",
+		"description": "The six @idiomark npm packages"
+	},
+	{
+		"name": "docs",
+		"description": "Documentation map and spec status"
+	},
+	{
+		"name": "faq",
+		"description": "FAQ — privacy, prompting, honest status"
+	}
+]
