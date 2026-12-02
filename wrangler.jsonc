@@ -1,0 +1,5 @@
+{
+	"name": "idiombot",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-11-18"
+}

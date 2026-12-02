@@ -4,12 +4,11 @@
  * Names, versions, and descriptions verified against the npm registry
  * 2026-12-02: all six at 0.1.3, MIT. npm descriptions are canonical.
  */
-import type { SlashCommand } from './types';
+import { commandMeta, type SlashCommand } from './types';
 import { WAX_RED } from './tokens';
 
 const packages: SlashCommand = {
-	name: 'packages',
-	description: 'The six @idiomark npm packages',
+	...commandMeta('packages'),
 	response: {
 		type: 4,
 		data: {

@@ -4,12 +4,11 @@
  * Nav sections match docs-site/sidebars.js (2026-12-02 clone).
  * Spec status from spec/v1 + spec/v2 READMEs and docs-site/docs/{spec,v2-usage}.md.
  */
-import type { SlashCommand } from './types';
+import { commandMeta, type SlashCommand } from './types';
 import { WAX_RED } from './tokens';
 
 const docs: SlashCommand = {
-	name: 'docs',
-	description: 'Documentation map and spec status',
+	...commandMeta('docs'),
 	response: {
 		type: 4,
 		data: {
