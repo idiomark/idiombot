@@ -38,6 +38,15 @@ describe('command registry', () => {
 		expect(command.description.length).toBeLessThanOrEqual(100); // Discord limit
 		expect(command.response.type).toBe(4);
 	});
+
+	// Reverse-drift guard: scripts/register.mjs bulk-PUTs registry.json, so a
+	// stale entry there would register on Discord and 400 in the Worker.
+	it('registry.json names are all known to the Worker registry', async () => {
+		const registry = (await import('./registry.json')).default as { name: string }[];
+		for (const entry of registry) {
+			expect(COMMAND_NAMES).toContain(entry.name);
+		}
+	});
 });
 
 describe('voice rulings (terse, dry, honest)', () => {

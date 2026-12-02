@@ -7,8 +7,6 @@
 import { commandMeta, type SlashCommand } from './types';
 import { WAX_RED } from './tokens';
 
-export { WAX_RED };
-
 const idiomark: SlashCommand = {
 	...commandMeta('idiomark'),
 	response: {
