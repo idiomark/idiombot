@@ -6,4 +6,11 @@
 	"vars": {
 		"DISCORD_PUBLIC_KEY": "89dd7a4f65403a7f9aa1ffa2543221055f032defeea2e233940e2785873178db"
 	}
+,
+	// Presence keep-alive: free-plan DOs must be SQLite-backed (new_sqlite_classes).
+	"durable_objects": {
+		"bindings": [{ "name": "GATEWAY", "class_name": "GatewayPresence" }]
+	},
+	"migrations": [{ "tag": "v1", "new_sqlite_classes": ["GatewayPresence"] }],
+	"triggers": { "crons": ["*/5 * * * *"] }
 }

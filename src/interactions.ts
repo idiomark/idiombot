@@ -9,6 +9,10 @@ import { verifyInteraction } from './verify';
 
 export interface Env {
 	DISCORD_PUBLIC_KEY?: string;
+	/** The one real Worker secret — presence gateway auth only. */
+	DISCORD_TOKEN?: string;
+	/** Durable Object binding for the presence keep-alive (wrangler.jsonc). */
+	GATEWAY?: DurableObjectNamespace;
 }
 
 interface InteractionPayload {
