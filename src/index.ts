@@ -12,6 +12,13 @@ export default {
 		}
 		return handleInteraction(request, env);
 	},
+	async scheduled(_controller: ScheduledController, env: Env, _ctx: ExecutionContext): Promise<void> {
+		if (!env.GATEWAY) return;
+		const id = env.GATEWAY.idFromName('presence');
+		await env.GATEWAY.get(id).fetch('https://presence/ensure');
+	},
 };
+
+export { GatewayPresence } from './gateway';
 
 export type { Env };

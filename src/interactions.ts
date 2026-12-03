@@ -9,6 +9,8 @@ import { verifyInteraction } from './verify';
 
 export interface Env {
 	DISCORD_PUBLIC_KEY?: string;
+	/** Durable Object binding for the presence keep-alive (wrangler.jsonc). */
+	GATEWAY?: DurableObjectNamespace;
 }
 
 interface InteractionPayload {
