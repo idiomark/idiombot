@@ -2,4 +2,8 @@
 	"name": "idiombot",
 	"main": "src/index.ts",
 	"compatibility_date": "2026-11-18"
+,
+	"vars": {
+		"DISCORD_PUBLIC_KEY": "89dd7a4f65403a7f9aa1ffa2543221055f032defeea2e233940e2785873178db"
+	}
 }
